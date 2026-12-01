@@ -1,0 +1,37 @@
+feature,importance
+container_seal_broken,0.22457417579373598
+weight_anomaly,0.15015768896710835
+documentation_issue,0.10810308321542884
+route_deviation,0.0964349929608364
+port_congestion,0.09339059108945795
+container_age_days,0.06863095433020648
+declared_weight_tons,0.06161325137619066
+transshipment_count,0.02170255441268394
+cargo_type_Pharmaceuticals,0.014398690760457432
+cargo_type_Textiles,0.010530148879648277
+cargo_type_Food,0.00742817490709559
+cargo_type_Machinery,0.0069923315521536545
+vessel_flag_Malta,0.006675004601903938
+vessel_flag_UAE,0.006496322446730921
+shipping_company_Evergreen,0.0062968944316136735
+shipping_company_Hapag-Lloyd,0.006221311508069579
+vessel_flag_Singapore,0.006202942403904985
+shipping_company_Unknown Operator,0.006093671064989167
+vessel_flag_Marshall Islands,0.005955444925372484
+vessel_flag_Liberia,0.005868124610926047
+shipping_company_COSCO,0.005862786654328826
+shipping_company_MSC,0.005854294819082815
+vessel_flag_Panama,0.005843263529386396
+shipping_company_Maersk,0.005768117741542031
+shipping_company_OOCL,0.005733751328327125
+origin_country_UAE,0.005727455220224316
+cargo_type_Mixed Cargo,0.005655478785938075
+cargo_type_Electronics,0.005646239530792833
+origin_country_Nigeria,0.005576415922484674
+origin_country_China,0.0054596536448102044
+origin_country_India,0.005392967185417669
+origin_country_Indonesia,0.005237053463594503
+origin_country_Turkey,0.004845661522928208
+origin_country_Germany,0.004782703429294915
+origin_country_Singapore,0.004517241914190782
+origin_country_Pakistan,0.004330561069142305

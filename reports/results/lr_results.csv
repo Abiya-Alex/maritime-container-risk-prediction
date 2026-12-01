@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,roc_auc,best_params
+Logistic Regression,0.685,0.7143,0.685,0.6903,0.7897,"{'lr__C': 10.0, 'lr__solver': 'lbfgs'}"

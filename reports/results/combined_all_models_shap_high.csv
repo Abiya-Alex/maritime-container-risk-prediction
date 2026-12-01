@@ -1,0 +1,109 @@
+feature,mean_abs_shap_value,model
+container_seal_broken,1.0605542703178377,Logistic Regression
+weight_anomaly,0.7105812796875196,Logistic Regression
+documentation_issue,0.607921039579386,Logistic Regression
+route_deviation,0.5953344249148755,Logistic Regression
+port_congestion,0.5812937559934895,Logistic Regression
+cargo_type_Textiles,0.32712576971797724,Logistic Regression
+container_age_days,0.32468799992703257,Logistic Regression
+cargo_type_Machinery,0.23893233323185828,Logistic Regression
+cargo_type_Food,0.19151344364254871,Logistic Regression
+cargo_type_Electronics,0.11853068511573679,Logistic Regression
+vessel_flag_Malta,0.09451004403492673,Logistic Regression
+origin_country_UAE,0.08892448902224272,Logistic Regression
+vessel_flag_Liberia,0.07678598534055657,Logistic Regression
+shipping_company_OOCL,0.07428582138129866,Logistic Regression
+origin_country_Pakistan,0.07343045598291827,Logistic Regression
+cargo_type_Pharmaceuticals,0.07165902468397684,Logistic Regression
+shipping_company_Hapag-Lloyd,0.06499592252796085,Logistic Regression
+origin_country_India,0.06466183353625919,Logistic Regression
+cargo_type_Mixed Cargo,0.05968960341839837,Logistic Regression
+vessel_flag_UAE,0.04641862851975003,Logistic Regression
+declared_weight_tons,0.043925079171012966,Logistic Regression
+shipping_company_Unknown Operator,0.03958933767649424,Logistic Regression
+shipping_company_COSCO,0.03693408739199888,Logistic Regression
+shipping_company_MSC,0.03251271719758435,Logistic Regression
+origin_country_Nigeria,0.030839294078572575,Logistic Regression
+origin_country_Indonesia,0.022252892700476676,Logistic Regression
+shipping_company_Evergreen,0.017191937971484262,Logistic Regression
+transshipment_count,0.016173043322810415,Logistic Regression
+shipping_company_Maersk,0.015468718998690692,Logistic Regression
+origin_country_China,0.012162881984898139,Logistic Regression
+vessel_flag_Marshall Islands,0.011491799134732517,Logistic Regression
+origin_country_Turkey,0.010034038042282024,Logistic Regression
+origin_country_Singapore,0.006367898489997876,Logistic Regression
+origin_country_Germany,0.00553069936881527,Logistic Regression
+vessel_flag_Panama,0.005516597754669274,Logistic Regression
+vessel_flag_Singapore,0.0026503795319072097,Logistic Regression
+container_seal_broken,0.11779228717443599,Random Forest
+weight_anomaly,0.059863126508494194,Random Forest
+documentation_issue,0.05926317843413859,Random Forest
+route_deviation,0.033860964728944315,Random Forest
+port_congestion,0.026330882575139023,Random Forest
+container_age_days,0.021323943324961597,Random Forest
+declared_weight_tons,0.01930827345768154,Random Forest
+cargo_type_Pharmaceuticals,0.010272481062456885,Random Forest
+cargo_type_Textiles,0.007279743226120373,Random Forest
+transshipment_count,0.007270314043091929,Random Forest
+cargo_type_Machinery,0.004373525021222412,Random Forest
+cargo_type_Food,0.0028449599527127327,Random Forest
+origin_country_UAE,0.0024053223120233625,Random Forest
+vessel_flag_UAE,0.0021900709588658024,Random Forest
+shipping_company_COSCO,0.0021838312501890906,Random Forest
+vessel_flag_Malta,0.002114218556239734,Random Forest
+shipping_company_Hapag-Lloyd,0.0021060921242653636,Random Forest
+shipping_company_Evergreen,0.00206395443713163,Random Forest
+vessel_flag_Singapore,0.0019844338064542327,Random Forest
+shipping_company_Unknown Operator,0.001909154120343743,Random Forest
+cargo_type_Mixed Cargo,0.0018995865321687958,Random Forest
+origin_country_Nigeria,0.0018991251963898137,Random Forest
+origin_country_India,0.0018435830411473308,Random Forest
+vessel_flag_Liberia,0.0018168635898377047,Random Forest
+origin_country_China,0.0018070670496804907,Random Forest
+vessel_flag_Marshall Islands,0.001775415427235403,Random Forest
+vessel_flag_Panama,0.0017700317186277168,Random Forest
+shipping_company_MSC,0.0017668030929961559,Random Forest
+shipping_company_OOCL,0.0017260251350849876,Random Forest
+cargo_type_Electronics,0.0017129593737241773,Random Forest
+shipping_company_Maersk,0.001642236458270475,Random Forest
+origin_country_Turkey,0.0016236665376221848,Random Forest
+origin_country_Indonesia,0.0015374295746920037,Random Forest
+origin_country_Pakistan,0.0014163633588355916,Random Forest
+origin_country_Germany,0.0013746821498453205,Random Forest
+origin_country_Singapore,0.0013172024525062052,Random Forest
+container_seal_broken,1.4676120281219482,XGBoost
+weight_anomaly,0.9066984057426453,XGBoost
+documentation_issue,0.7633205056190491,XGBoost
+route_deviation,0.451225221157074,XGBoost
+port_congestion,0.3309811055660248,XGBoost
+container_age_days,0.2935614287853241,XGBoost
+declared_weight_tons,0.14267566800117493,XGBoost
+cargo_type_Pharmaceuticals,0.07623004168272018,XGBoost
+transshipment_count,0.04000670090317726,XGBoost
+cargo_type_Machinery,0.03293336555361748,XGBoost
+cargo_type_Textiles,0.030001893639564514,XGBoost
+origin_country_UAE,0.0285862497985363,XGBoost
+shipping_company_OOCL,0.02453095279633999,XGBoost
+origin_country_India,0.024374477565288544,XGBoost
+vessel_flag_UAE,0.022094005718827248,XGBoost
+origin_country_China,0.017697108909487724,XGBoost
+vessel_flag_Malta,0.015482932329177856,XGBoost
+shipping_company_Hapag-Lloyd,0.015450726263225079,XGBoost
+origin_country_Nigeria,0.014808529056608677,XGBoost
+cargo_type_Electronics,0.01464306190609932,XGBoost
+origin_country_Indonesia,0.013216320425271988,XGBoost
+vessel_flag_Singapore,0.013039477169513702,XGBoost
+origin_country_Germany,0.010835970751941204,XGBoost
+shipping_company_Unknown Operator,0.010316123254597187,XGBoost
+vessel_flag_Liberia,0.010281709022819996,XGBoost
+shipping_company_Evergreen,0.009887036867439747,XGBoost
+cargo_type_Food,0.009837987832725048,XGBoost
+cargo_type_Mixed Cargo,0.009618994779884815,XGBoost
+origin_country_Turkey,0.008886161260306835,XGBoost
+vessel_flag_Panama,0.007433390244841576,XGBoost
+shipping_company_COSCO,0.007380679249763489,XGBoost
+origin_country_Singapore,0.006704345811158419,XGBoost
+shipping_company_Maersk,0.006139708682894707,XGBoost
+shipping_company_MSC,0.005596044007688761,XGBoost
+vessel_flag_Marshall Islands,0.004820116795599461,XGBoost
+origin_country_Pakistan,0.004131206776946783,XGBoost

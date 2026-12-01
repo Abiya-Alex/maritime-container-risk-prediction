@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,roc_auc,best_params
+Random Forest,0.7246,0.7243,0.7246,0.7204,0.8104,"{'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'min_samples_split': 5, 'n_estimators': 300}"

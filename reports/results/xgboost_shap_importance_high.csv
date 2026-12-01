@@ -1,0 +1,37 @@
+feature,mean_abs_shap_value
+container_seal_broken,1.467612
+weight_anomaly,0.9066984
+documentation_issue,0.7633205
+route_deviation,0.45122522
+port_congestion,0.3309811
+container_age_days,0.29356143
+declared_weight_tons,0.14267567
+cargo_type_Pharmaceuticals,0.07623004
+transshipment_count,0.0400067
+cargo_type_Machinery,0.032933366
+cargo_type_Textiles,0.030001894
+origin_country_UAE,0.02858625
+shipping_company_OOCL,0.024530953
+origin_country_India,0.024374478
+vessel_flag_UAE,0.022094006
+origin_country_China,0.017697109
+vessel_flag_Malta,0.015482932
+shipping_company_Hapag-Lloyd,0.015450726
+origin_country_Nigeria,0.014808529
+cargo_type_Electronics,0.014643062
+origin_country_Indonesia,0.01321632
+vessel_flag_Singapore,0.013039477
+origin_country_Germany,0.010835971
+shipping_company_Unknown Operator,0.010316123
+vessel_flag_Liberia,0.010281709
+shipping_company_Evergreen,0.009887037
+cargo_type_Food,0.009837988
+cargo_type_Mixed Cargo,0.009618995
+origin_country_Turkey,0.008886161
+vessel_flag_Panama,0.0074333902
+shipping_company_COSCO,0.0073806792
+origin_country_Singapore,0.006704346
+shipping_company_Maersk,0.0061397087
+shipping_company_MSC,0.005596044
+vessel_flag_Marshall Islands,0.004820117
+origin_country_Pakistan,0.004131207
